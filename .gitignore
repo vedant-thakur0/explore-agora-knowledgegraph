@@ -1,0 +1,27 @@
+# Original monolith — kept locally as the byte-faithful equivalence reference for the
+# agora_kg/ refactor, but excluded from version control (the package supersedes it).
+agora_causal_graph_rag.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Refactor eval logs + phase sentinel (local working artifacts)
+.claude/eval/
+
+# Generated graph artifacts and query outputs
+agora_graph.pkl
+agora_graph.json
+graph_data.json
+query_result.html
+result_*.json
+
+# OS / editor
+.DS_Store

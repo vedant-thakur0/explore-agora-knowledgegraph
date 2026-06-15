@@ -1,0 +1,18 @@
+# Core data + graph
+pandas>=2.2.0
+numpy>=1.26.0,<2.0.0
+networkx>=3.3
+
+# NLP (dependency parsing, entity extraction) — also requires the spaCy model:
+#   python -m spacy download en_core_web_sm
+spacy>=3.7.0
+
+# Visualization
+pyvis>=0.3.2
+
+# Optional: embedding paths (guarded import)
+sentence-transformers>=2.7.0
+
+# Optional: local Mistral GGUF inference (imported lazily inside the LLM provider)
+# llama-cpp-python>=0.2.0
+# huggingface_hub>=0.23.0
