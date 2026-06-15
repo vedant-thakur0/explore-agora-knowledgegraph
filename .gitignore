@@ -25,3 +25,6 @@ result_*.json
 
 # OS / editor
 .DS_Store
+
+# Claude Code working dir (skills, plans, eval hook — local tooling)
+.claude/
